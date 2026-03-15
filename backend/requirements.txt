@@ -1,0 +1,35 @@
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+
+# Machine Learning & Model Persistence
+joblib>=1.2.0
+
+# Optional: For API Integration
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Optional: For Supabase Integration
+supabase>=1.0.0
+
+# Optional: For Advanced Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Optional: For Time Series Analysis
+statsmodels>=0.14.0
+
+# Optional: For Real-time MQTT Communication
+paho-mqtt>=1.6.0
+
+# Optional: For Ethereum Blockchain Integration
+web3>=6.0.0
+
+# Optional: For Enhanced Logging
+python-json-logger>=2.0.0
+
+# Development Tools
+pytest>=7.3.0
+black>=23.0.0
+flake8>=6.0.0
